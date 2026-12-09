@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fidèle : le rappel qui fait revenir tes clients</title>
+<meta name="description" content="Tes clients ne t'ont pas quitté, ils ont oublié de reprendre rendez-vous. Fidèle leur envoie le bon rappel au bon moment. 9 €/mois, remboursé sous 30 jours.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Fidèle : le rappel qui fait revenir tes clients">
+<meta property="og:description" content="Tes clients ne t'ont pas quitté, ils ont oublié de reprendre rendez-vous. Accès fondateur à 9 €/mois, remboursé sous 30 jours.">
+<meta name="theme-color" content="#FAF6EF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23B8431F'/%3E%3Ctext x='16' y='24' font-size='22' font-family='Georgia,serif' font-weight='700' fill='%23FAF6EF' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--creme:#FAF6EF;--encre:#1E1B18;--accent:#B8431F;--accent-fonce:#8F3316;--gris:#6B635B;--trait:#E3DACB;--papier:#FFFDF9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--creme);color:var(--encre);font:400 1.0625rem/1.6 "DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%;padding-bottom:84px}
+h1,h2,h3{font-family:Fraunces,Georgia,"Times New Roman",serif;line-height:1.12;margin:0}
+h1{font-weight:800;font-size:clamp(2.1rem,9vw,3.4rem);letter-spacing:-.02em}
+h2{font-weight:800;font-size:clamp(1.6rem,6vw,2.2rem);letter-spacing:-.01em;margin-bottom:.75rem}
+h3{font-weight:600;font-size:1.2rem;margin-bottom:.25rem}
+p{margin:0 0 1rem}
+a{color:var(--accent-fonce)}
+.wrap{max-width:40rem;margin:0 auto;padding:0 1.25rem}
+section{padding:2.75rem 0;border-top:1px solid var(--trait)}
+header{padding:1.1rem 0}
+.logo{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:1.5rem;color:var(--encre);text-decoration:none}
+.hero{padding:1.25rem 0 2.5rem}
+.sub{font-size:1.2rem;margin:1.1rem 0 1.5rem}
+.btn{display:block;width:100%;text-align:center;background:var(--accent);color:#fff;font-weight:700;font-size:1.125rem;padding:1rem 1.25rem;border-radius:6px;text-decoration:none;min-height:56px}
+.btn:hover{background:var(--accent-fonce)}
+.btn:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--encre);outline-offset:3px}
+.note{font-size:.95rem;color:var(--gris);margin:.6rem 0 0;text-align:center}
+.garantie{border:2px solid var(--encre);background:var(--papier);padding:1rem 1.1rem;margin-top:1.25rem;border-radius:6px}
+.garantie strong{font-family:Fraunces,Georgia,serif;font-size:1.1rem}
+.garantie p{margin:.3rem 0 0;font-size:.98rem}
+.chiffre{background:var(--encre);color:var(--creme);padding:1.5rem 1.25rem;border-radius:6px;margin:1.25rem 0}
+.chiffre .gros{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:2.6rem;line-height:1;color:#fff}
+.chiffre p{margin:.5rem 0 0}
+.petit{font-size:.9rem;color:var(--gris)}
+.chiffre .petit{color:#CFC6B8}
+.liste{list-style:none;margin:0;padding:0}
+.liste li{padding:1rem 0;border-bottom:1px solid var(--trait)}
+.liste li:last-child{border-bottom:0}
+.etapes{counter-reset:e;list-style:none;margin:0;padding:0}
+.etapes li{counter-increment:e;position:relative;padding:0 0 1.1rem 2.6rem}
+.etapes li::before{content:counter(e);position:absolute;left:0;top:-.1rem;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--encre);color:var(--creme);font-weight:700;text-align:center;line-height:1.9rem}
+.prix{background:var(--papier);border:1px solid var(--trait);border-radius:6px;padding:1.5rem 1.25rem}
+.prix .montant{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:3rem;line-height:1}
+.prix .montant span{font-size:1.1rem;font-weight:600}
+.prix ul{padding-left:1.1rem;margin:1rem 0 1.25rem}
+.prix li{margin-bottom:.35rem}
+details{border-bottom:1px solid var(--trait);padding:.9rem 0}
+summary{font-weight:700;cursor:pointer;min-height:44px;display:flex;align-items:center}
+details p{margin:.4rem 0 .2rem}
+.legal h2{font-size:1.35rem}
+.legal h3{margin-top:1.25rem}
+.legal p,.legal li{font-size:.95rem}
+.champ{background:#FFE9A8;padding:0 .25rem;border-radius:3px;font-weight:500}
+footer{border-top:1px solid var(--trait);padding:1.75rem 0 2.5rem;font-size:.95rem}
+footer a{margin-right:1rem;display:inline-block;padding:.3rem 0}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:var(--creme);border-top:1px solid var(--trait);padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom));z-index:5}
+.sticky .btn{max-width:40rem;margin:0 auto;padding:.85rem 1rem}
+@media (min-width:48rem){body{padding-bottom:0}.sticky{display:none}.btn{display:inline-block;width:auto;padding:1rem 2rem}.note{text-align:left}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap"><a class="logo" href="#">Fidèle</a></div></header>
+
+<main>
+<div class="wrap">
+
+<div class="hero">
+  <h1>Tes clients ne t'ont pas quitté. Ils ont oublié de reprendre rendez-vous.</h1>
+  <p class="sub">Fidèle envoie à chacun le bon message, au bon moment, avec une offre de retour à usage unique. Tu n'as rien à relancer à la main.</p>
+  <a class="btn" href="https://buy.stripe.com/test_6oU3cu3597PN8haglZ2Nq00">Réserver mon accès fondateur, 9 €/mois</a>
+  <p class="note">Sans engagement, résiliable à tout moment.</p>
+  <div class="garantie">
+    <strong>Satisfait ou remboursé pendant 30 jours</strong>
+    <p>Écris-nous un email dans les 30 jours après ton paiement : tu es remboursé en intégral, sans justification, sous 5 jours ouvrés.</p>
+  </div>
+</div>
+
+<section>
+  <h2>Ce que l'oubli te coûte chaque mois</h2>
+  <p>Personne ne tient de fichier clients, et personne ne relance. Le client était content, il revient simplement six semaines trop tard, ou jamais.</p>
+  <div class="chiffre">
+    <div class="gros">525 €</div>
+    <p>de passages en moins par cycle de six semaines, pour un salon de 150 clients réguliers où 15 oublient de revenir à temps, à 35 € la coupe.</p>
+    <p class="petit">Exemple chiffré à adapter à ton salon, pas une promesse de résultat.</p>
+  </div>
+  <p>Une seule coupe récupérée couvre presque quatre mois de Fidèle.</p>
+</section>
+
+<section>
+  <h2>Trois choses, et rien d'autre</h2>
+  <ul class="liste">
+    <li><h3>Tu notes un numéro ou un email au moment de payer</h3>C'est tout ce que tu fais, quelques secondes par client.</li>
+    <li><h3>Le rappel part tout seul au bon moment</h3>Après le délai naturel de ta prestation, par exemple six semaines après une coupe.</li>
+    <li><h3>Tu vois ce que ça te rapporte</h3>Un compteur te montre les clients revenus et le chiffre généré par les rappels.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Comment ça se passe</h2>
+  <ol class="etapes">
+    <li><strong>Tu réserves ton accès fondateur</strong> en payant 9 € pour le premier mois.</li>
+    <li><strong>Tu reçois ton accès par email</strong> au plus tard 14 jours après ton paiement.</li>
+    <li><strong>Tu règles ton délai de rappel</strong> et ton offre de retour une fois, puis tu n'y touches plus.</li>
+  </ol>
+  <p class="petit">Fidèle est en cours de finition. Les commerçants fondateurs l'utilisent en premier, et leurs retours décident de la suite.</p>
+</section>
+
+<section id="prix">
+  <h2>Un prix qui se rembourse vite</h2>
+  <div class="prix">
+    <div class="montant">9 € <span>par mois</span></div>
+    <p class="petit">soit 0,30 € par jour, tarif fondateur garanti à vie pour les 10 premiers commerçants.</p>
+    <ul>
+      <li>Rappels automatiques, sans limite de clients</li>
+      <li>Offre de retour à usage unique</li>
+      <li>Compteur de clients revenus et de chiffre généré</li>
+    </ul>
+    <a class="btn" href="https://buy.stripe.com/test_6oU3cu3597PN8haglZ2Nq00">Réserver mon accès fondateur</a>
+    <p class="note">Sans engagement, résiliable à tout moment. Paiement sécurisé par Stripe.</p>
+  </div>
+  <div class="garantie">
+    <strong>Satisfait ou remboursé pendant 30 jours</strong>
+    <p>Pour être remboursé : envoie un email à <span class="champ">[EMAIL DE CONTACT]</span> avec l'adresse utilisée pour payer. Le remboursement part sous 5 jours ouvrés, il arrive ensuite selon ta banque.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Tes questions</h2>
+  <details><summary>Est-ce que ça marche pour mon salon ?</summary><p>Si tes clients reviennent à intervalle régulier (coiffure, barbier, ongles, soins), oui : c'est exactement fait pour ça. Si ton activité est ponctuelle, ce n'est pas le bon outil, et tu es remboursé.</p></details>
+  <details><summary>Combien de temps ça me prend ?</summary><p>Un réglage au départ, de quelques minutes. Ensuite, quelques secondes par client pour noter son numéro ou son email au moment de payer.</p></details>
+  <details><summary>Et si je veux arrêter ?</summary><p>Tu résilies quand tu veux, sans préavis et sans frais, et tu ne paies pas le mois suivant. Dans les 30 premiers jours, tu es en plus remboursé.</p></details>
+  <details><summary>À quoi sert exactement ce que je paie ?</summary><p>À l'envoi automatique de tes rappels, à l'offre de retour à usage unique et au compteur qui te montre ce que ça rapporte. Pendant la phase fondateur, tu paies aussi pour être écouté : tes demandes passent en premier.</p></details>
+</section>
+
+<section class="legal" id="mentions">
+  <h2>Mentions légales</h2>
+  <p><strong>Éditeur :</strong> <span class="champ">[NOM / RAISON SOCIALE]</span>, <span class="champ">[STATUT, ex. entrepreneur individuel]</span>, SIRET <span class="champ">[SIRET]</span>, <span class="champ">[ADRESSE]</span>.</p>
+  <p><strong>Directeur de la publication :</strong> <span class="champ">[NOM]</span>. <strong>Contact :</strong> <span class="champ">[EMAIL DE CONTACT]</span>.</p>
+  <p><strong>TVA :</strong> <span class="champ">[« TVA non applicable, art. 293 B du CGI » si franchise en base, sinon n° de TVA]</span>.</p>
+  <p><strong>Hébergeur :</strong> Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis.</p>
+</section>
+
+<section class="legal" id="cgv">
+  <h2>Conditions générales de vente</h2>
+  <h3>Objet</h3>
+  <p>Fidèle est un service en ligne d'envoi de rappels automatiques aux clients d'un commerce, proposé sur abonnement mensuel.</p>
+  <h3>Prix et paiement</h3>
+  <p>L'abonnement coûte 9 € par mois (<span class="champ">[TTC ou TVA non applicable]</span>), payé par carte via Stripe, renouvelé chaque mois. Le tarif fondateur de 9 € est conservé tant que l'abonnement n'est pas résilié.</p>
+  <h3>Livraison</h3>
+  <p>L'accès est envoyé par email au plus tard 14 jours après le paiement.</p>
+  <h3>Résiliation</h3>
+  <p>Tu peux résilier à tout moment par email à <span class="champ">[EMAIL DE CONTACT]</span>. La résiliation prend effet à la fin de la période déjà payée.</p>
+  <h3>Garantie satisfait ou remboursé</h3>
+  <p>Pendant 30 jours après le premier paiement, tu peux demander le remboursement intégral par email, sans justification. Il est effectué sous 5 jours ouvrés.</p>
+  <h3>Litiges</h3>
+  <p>Le droit français s'applique. <span class="champ">[Médiateur de la consommation, si tu vends à des particuliers]</span>.</p>
+</section>
+
+<section class="legal" id="confidentialite">
+  <h2>Politique de confidentialité</h2>
+  <p>Cette page ne dépose aucun cookie de suivi. Le paiement est traité par Stripe, qui reçoit tes données de carte : nous ne les voyons jamais. Nous gardons ton email et l'historique de ton abonnement pour te livrer le service et répondre à tes demandes, pendant la durée de l'abonnement puis la durée légale de conservation.</p>
+  <p>Pour accéder à tes données, les corriger ou les supprimer, écris à <span class="champ">[EMAIL DE CONTACT]</span>. Tu peux aussi saisir la CNIL (cnil.fr).</p>
+</section>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="#mentions">Mentions légales</a>
+    <a href="#cgv">Conditions générales de vente</a>
+    <a href="#confidentialite">Confidentialité</a>
+    <p class="petit">Fidèle, <span class="champ">[NOM / RAISON SOCIALE]</span></p>
+  </div>
+</footer>
+
+<div class="sticky"><a class="btn" href="https://buy.stripe.com/test_6oU3cu3597PN8haglZ2Nq00">Réserver mon accès, 9 €/mois</a></div>
+
+</body>
+</html>
